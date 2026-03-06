@@ -1,0 +1,38 @@
+html(lang="es")
+  head
+    title #{title}
+    link(href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700&display=swap" rel="stylesheet")
+    style(type="text/css").
+      strong {
+        font-weight: 600;
+      }
+      a.button-link {
+        text-decoration: none;
+        margin: 0 auto;
+        background-color: #32bdbb;
+        border-radius: 2rem;
+        border: none;
+        color: white;
+        padding: 15px 32px;
+        text-align: center;
+        display: table !important;
+        font-size: 16px;
+      }
+  body(style="font-family: 'Source Sans Pro', sans-serif; font-size: 16px; color: #444444; background-color: #f6f8f9; margin: 0; padding: 0")
+    - var baseUrl = process.env.BASE_URL || ''
+    - var frontUrl = process.env.FRONT_URL || ''
+    table(style="width: 650;" align="center" cellpadding="0" cellspacing="0")
+      tr 
+        td(style="height: 20px;")
+      tr 
+        td(style="padding: 30px 55px; background-color: #ffffff")
+          block content
+      tr 
+        td(style="height: 20px; background-color: #ffffff; border-bottom: 1px solid grey")
+      tr
+        td(style="text-align: center; background-color: #ffffff; padding: 30px 60px;")
+          p
+            a(href=frontUrl)
+              img(src=baseUrl + "/static/fisevi-logo.png" alt="Fisevi" style="width: 200px; height: auto; margin: 0 auto; display: block;")
+      tr
+        td(style="height: 20px;")

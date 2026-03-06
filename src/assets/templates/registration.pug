@@ -1,0 +1,13 @@
+extends ./layout.pug 
+
+block content
+  h2 
+    | Hola, #{user.firstName}:
+  p 
+    | Te damos la bienvenida a la aplicación de IMPaCT de FISEVI. Esta aplicación web te ayudará en tu rehabilitación cardiopulmonar.
+  p 
+    | Entra en #[a #[strong #{domain}]] y en cuanto completes tu perfil ¡podrás empezar a hacer tus ejercicios!
+  a(class='button-link' href=link) 
+    | Completar perfil
+  p
+    | NOTA: este enlace caduca en 24 horas. 

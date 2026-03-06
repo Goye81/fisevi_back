@@ -1,0 +1,24 @@
+extends ./layout.pug
+
+block content 
+  h2 
+    | Hola, #{name}:
+  p
+    | Esta persona acaba de hacer el primer reto del programa que le asignaste:
+  ul 
+    li 
+        span 
+        | Paciente: 
+        ul 
+          li 
+            | #{patient.lastName}, #{patient.firstName}
+          li
+            | #{patient.email}
+    li
+      | Programa: #{programName}
+    li
+      | Fecha de inicio del programa: #{programStartDate}
+  p 
+    | Puedes hacer su seguimiento cuando quieras: 
+    a(href=link) 
+      | #{domain}

@@ -1,0 +1,73 @@
+{
+  "errors": {
+    "authenticate": "Por favor, identifiquese",
+    "incorrect-mail-pass": "Email o contraseña incorrectas",
+    "internal-error": "Error interno del servidor",
+    "invalid-email": "Email no válido",
+    "page-not-found": "Página no encontrada",
+    "program-assigned": "Programa ya asignado",
+    "program-not-found": "Programa no encontrado",
+    "program-not-ready": "Programa no listo para ser usado",
+    "program-not-active": "Programa no activo",
+    "level-not-found": "Nivel no encontrado",
+    "not-found": "No encontrado",
+    "token-not-found": "Token no encontrado",
+    "forbidden": "No tiene permisos para realizar la acción",
+    "token-expired": "Token expirado",
+    "hospital-not-found": "Hospital no encontrado",
+    "hospital-already-exists": "Ya existe un hospital con esos datos",
+    "hospital-not-same": "El hospital del profesional y del paciente deben ser el mismo",
+    "level-exercise-existed": "Ya existe un ejercicio con ese orden",
+    "level-exercise-not-found": "Ejercicio no encontrado en el nivel",
+    "exercise-not-found": "Ejercicio no encontrado",
+    "exercise-assigned": "Ejercicio ya asignado",
+    "resource-is-used": "El recurso está siendo usado",
+    "user-not-found": "Usuario no encontrado",
+    "user-already-confirmed": "El usuario ya ha completado el perfil",
+    "thumbnail-not-found": "Thumbnail no encontrado",
+    "file-not-created": "No se ha podido crear el fichero",
+    "file-type-not-allowed": "Tipo de fichero no permitido",
+    "file-too-large": "El fichero es demasiado grande",
+    "file-not-found": "Fichero no encontrado",
+    "patient-program-not-found": "Asignación de programa no encontrado"
+  },
+  "validations": {
+    "number": "El campo \"{{resource}}\" tiene que ser un número",
+    "required": "El campo \"{{resource}}\" es obligatorio",
+    "not-valid": "El campo \"{{resource}}\" no es válido",
+    "min": "El valor mínimo para el campo \"{{resource}}\" es {{min}}",
+    "max": "El valor máximo para el campo \"{{resource}}\" es {{max}}",
+    "interval": "El valor del campo \"{{resource}}\" tiene que estar entre {{min}} y {{max}}",
+    "integer": "El campo \"{{resource}}\" tiene que ser un número entero",
+    "only": "El campo \"{{resource}}\" solo admite los valores de {{valid}}",
+    "object-base": "Es necesario el campo \"body\""
+  },
+  "middleware": {
+    "incorrect-token": "Tipo de token inválido"
+  },
+  "email": {
+    "registration-subject": "Te damos la bienvenida a IMPaCT",
+    "reset-password-subject": "Solicitud de cambio de contraseña",
+    "program-started-subject": "{{patientName}} ha comenzado el programa que le asignaste"
+  },
+  "datetime": {
+    "second_one": "{{count}} segundo",
+    "second_other": "{{count}} segundos",
+    "minute_one": "{{count}} minuto",
+    "minute_other": "{{count}} minutos",
+    "minute-and_one": "{{count}} minuto y",
+    "minute-and_other": "{{count}} minutos y",
+    "hour_one": "{{count}} hora",
+    "hour_other": "{{count}} horas",
+    "hour-comma_one": "{{count}} hora,",
+    "hour-comma_other": "{{count}} horas,",
+    "hour-and_one": "{{count}} hora y",
+    "hour-and_other": "{{count}} horas y"
+  },
+  "lang-utils": {
+    "and": "y"
+  },
+  "resources": {
+    "copy": "Copia"
+  }
+}
